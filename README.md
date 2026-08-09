@@ -9,7 +9,8 @@ Welcome — this repository is a central portfolio that collects links and short
 - [Just-AI-telegram-bot](https://github.com/imsamtaha/Just-AI-telegram-bot) — An AI-powered platform delivering automation solutions (Telegram bot)
 - [just-ai-worldcup](https://github.com/imsamtaha/just-ai-worldcup) — The_world_cup_board (TypeScript)
 - [Just_AI-platform-](https://github.com/imsamtaha/Just_AI-platform-) — The AI Ecosystem (TypeScript)
-
+-
+[justAI_telegram_bot] 
 ---
 
 ## About
