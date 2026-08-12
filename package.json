@@ -1,0 +1,22 @@
+{
+  "name": "just-ai-prompts",
+  "version": "2.0.0",
+  "description": "Premium AI prompt engineering platform - Optimized",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "analyze": "vite-plugin-visualizer",
+    "lighthouse": "node scripts/lighthouse.js",
+    "minify-css": "cssnano src/css/main.css -o dist/styles.min.css"
+  },
+  "devDependencies": {
+    "vite": "^4.5.0",
+    "terser": "^5.25.0",
+    "cssnano": "^6.0.0",
+    "@vitejs/plugin-basic-ssl": "^1.0.0",
+    "vite-plugin-visualizer": "^0.10.0"
+  },
+  "dependencies": {}
+}
